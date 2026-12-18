@@ -1,0 +1,15 @@
+{
+  "models_repository": "open-traffic-generator/models",
+  "models_tag": "v1.73.0",
+  "openapi_asset_url": "https://github.com/open-traffic-generator/models/releases/download/v1.73.0/openapi.yaml",
+  "openapi_sha256": "01661ebf433ef32a86e05aac803c0d66429581133f5b74b77575ba0c7b22e56a",
+  "openapi_validation_skipped": true,
+  "openapiart_repository": "fenner/openapiart",
+  "openapiart_source": "github",
+  "openapiart_ref": "rpclogger-builder",
+  "openapiart_commit": "4c31c147429136d9467d55ec46265030e3021e7b",
+  "go_module": "github.com/open-traffic-generator/snappi/gosnappi",
+  "builder_commit": "82d4526303d4a03bf847e486fbb6d33e58307a8e",
+  "generated_at": "2026-12-18T19:36:17+00:00",
+  "go_version": "go version go1.26.11 linux/amd64"
+}
